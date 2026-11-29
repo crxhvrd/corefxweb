@@ -15,7 +15,7 @@ Cada efeito do CoreFX é ligado e ajustado num só lugar: a janela **CoreFX Addo
 
 Vale para o Legacy Singleplayer e o Legacy FiveM. O menu tem dez abas.
 - **Ray Tracing**: Ray Tracing **Vanilla** ou **FXRT**, um botão para cada parte do FXRT e o Performance Mode. Veja **FXRT** abaixo.
-- **Upscaling**: Anti-Aliasing, e Frame Generation com Low Latency (veja **Anti-aliasing e upscaling** e **Geração de quadros** abaixo).
+- **Upscaling**: Anti-Aliasing, Frame Generation e Latency (Low Latency, Frame Rate Cap) (veja **Anti-aliasing e upscaling** e **Geração de quadros** abaixo).
 - **Reflections**: Screen-Space Reflections e Wet Surfaces (superfícies molhadas).
 - **Vehicles & Peds**: Vehicle Paint RGB Fixes (a pintura sai na cor que você escolheu no seletor RGB, em vez da versão bem mais clara do jogo), gotas de chuva nos veículos, flocos metálicos, casca de laranja, Wheel Motion Blur e Vehicle Lights: um controle geral do brilho das partes luminosas mais controles por tipo para faróis, lanternas, setas, luzes de freio, luzes de ré, farol alto, letreiros e sirenes. Também gotas de chuva nas pessoas e nas armas.
 - **Lighting**: coronas; mudança de cor dos postes com intensidade e cor do poste e dos fachos/neblina, três faixas de cor configuráveis e Streetlight Specular (o rastro que um poste deixa no asfalto, mais nítido e brilhante quando está molhado); Detail Shadows e Sun Contact Shadows.
@@ -79,12 +79,14 @@ A linha **Running now** embaixo do Anti-Aliasing mostra o que realmente desenhou
 
 O **Frame Generation** na aba Upscaling cria um quadro entre cada dois que o jogo renderiza, então chegam à tela mais ou menos o dobro. Funciona com todas as opções de anti-aliasing.
 - **AMD FSR**: qualquer placa recente. Deixa o HUD fora dos quadros gerados (não no HDR).
-- **Intel XeSS**: qualquer placa recente, com a redução de latência XeLL da Intel, que liga junto. Não funciona enquanto o RivaTuner Statistics Server (RTSS) está rodando.
+- **Intel XeSS**: qualquer placa recente, com a redução de latência XeLL da Intel, que liga junto.
 - **NVIDIA DLSS**: série RTX 40 e mais novas. Numa RTX 50, o **Frames Shown** vai até 4x.
 
 A geração de quadros precisa do **Screen Type** do jogo em **Windowed Borderless**, adiciona um pouco de input lag e pausa enquanto o menu está aberto. Funciona melhor a partir de uns 60 fps.
 
-O **Low Latency** (Off, On, On + Boost) liga o NVIDIA Reflex ou o AMD Anti-Lag 2, para os quadros não ficarem na fila. Neste jogo ele custa quadros: nos nossos testes, cerca de um terço a menos de lag por cerca de um sexto a menos de quadros. O On + Boost mantém uma placa NVIDIA no clock máximo. Enquanto a geração de quadros está rodando, ela mesma mantém a latência baixa.
+O cartão **Latency**, ao lado, funciona com ou sem geração de quadros, com qualquer anti-aliasing:
+- O **Low Latency** (Off, On, On + Boost) liga o NVIDIA Reflex ou o AMD Anti-Lag 2, para os quadros não ficarem na fila. O GTA V já mantém poucos quadros na fila, então nos nossos testes o lag quase não mudou, e ele não custa quadros. O On + Boost mantém uma placa NVIDIA no clock máximo. Enquanto a geração de quadros está rodando, ela mesma mantém a latência baixa.
+- O **Frame Rate Cap** (desligado por padrão; 120 fps ao ligar) limita o jogo à taxa de quadros definida em **Cap**. Coloque um pouco abaixo do que a sua placa alcança: assim ela nunca fica no máximo, os quadros não esperam por ela e o input lag cai (nos nossos testes, cerca de um quarto a menos com um limite de 40 fps onde o jogo fazia 44). Com geração de quadros, ele limita os quadros do próprio jogo; o dobro é exibido.
 
 ## Desempenho e memória de vídeo
 

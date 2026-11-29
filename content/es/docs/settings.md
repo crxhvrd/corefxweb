@@ -15,7 +15,7 @@ Cada efecto de CoreFX se activa y se ajusta desde un solo lugar: la ventana **Co
 
 Se aplica a Legacy Singleplayer y Legacy FiveM. El menú tiene diez pestañas.
 - **Ray Tracing**: Ray Tracing **Vanilla** o **FXRT**, un interruptor para cada parte de FXRT y Performance Mode. Consulta **FXRT** más abajo.
-- **Upscaling**: Anti-Aliasing, y Frame Generation con Low Latency (consulta **Antialiasing y escalado** y **Generación de fotogramas** más abajo).
+- **Upscaling**: Anti-Aliasing, Frame Generation y Latency (Low Latency, Frame Rate Cap) (consulta **Antialiasing y escalado** y **Generación de fotogramas** más abajo).
 - **Reflections**: Screen-Space Reflections y Wet Surfaces (superficies mojadas).
 - **Vehicles & Peds**: Vehicle Paint RGB Fixes (la pintura sale del color que elegiste en el selector RGB, en lugar de la versión mucho más clara del juego), gotas de lluvia en vehículos, destellos metálicos, piel de naranja, Wheel Motion Blur y Vehicle Lights: un control general del brillo de las partes luminosas más controles por tipo para faros, luces traseras, intermitentes, luces de freno, de marcha atrás, largas, letreros y sirenas. También gotas de lluvia en personas y armas.
 - **Lighting**: coronas; cambio de color de las farolas con intensidad y color de la farola y de los haces/la niebla, tres bandas de color configurables y Streetlight Specular (la estela que deja una farola en la calzada, más nítida y brillante cuando está mojada); Detail Shadows y Sun Contact Shadows.
@@ -79,12 +79,14 @@ La línea **Running now** bajo Anti-Aliasing muestra qué dibujó realmente el �
 
 **Frame Generation** en la pestaña Upscaling crea un fotograma entre cada dos que renderiza el juego, así que llegan a la pantalla aproximadamente el doble. Funciona con todas las opciones de antialiasing.
 - **AMD FSR**: cualquier tarjeta reciente. Deja el HUD fuera de los fotogramas generados (no en HDR).
-- **Intel XeSS**: cualquier tarjeta reciente, con la reducción de latencia XeLL de Intel, que se activa con él. No funciona mientras RivaTuner Statistics Server (RTSS) está en ejecución.
+- **Intel XeSS**: cualquier tarjeta reciente, con la reducción de latencia XeLL de Intel, que se activa con él.
 - **NVIDIA DLSS**: serie RTX 40 y posteriores. En una RTX 50, **Frames Shown** llega hasta 4x.
 
 La generación de fotogramas necesita el **Screen Type** del juego en **Windowed Borderless**, añade algo de retraso de entrada y se pausa mientras el menú está abierto. Funciona mejor a partir de unos 60 fps.
 
-**Low Latency** (Off, On, On + Boost) activa NVIDIA Reflex o AMD Anti-Lag 2, para que los fotogramas no se acumulen en cola. En este juego cuesta fotogramas: en nuestras pruebas, alrededor de un tercio menos de retraso por alrededor de un sexto menos de fotogramas. On + Boost mantiene una tarjeta NVIDIA a frecuencias máximas. Mientras funciona la generación de fotogramas, ella misma mantiene baja la latencia.
+La tarjeta **Latency**, al lado, funciona con o sin generación de fotogramas y con cualquier antialiasing:
+- **Low Latency** (Off, On, On + Boost) activa NVIDIA Reflex o AMD Anti-Lag 2, para que los fotogramas no se acumulen en cola. GTA V ya mantiene pocos fotogramas en cola, así que en nuestras pruebas apenas cambió el retraso, y no cuesta fotogramas. On + Boost mantiene una tarjeta NVIDIA a frecuencias máximas. Mientras funciona la generación de fotogramas, ella misma mantiene baja la latencia.
+- **Frame Rate Cap** (desactivado por defecto; 120 fps al activarlo) limita el juego a la tasa de fotogramas fijada en **Cap**. Ponlo un poco por debajo de lo que alcanza tu tarjeta: así nunca va al máximo, los fotogramas no la esperan y el retraso de entrada baja (en nuestras pruebas, alrededor de una cuarta parte con un límite de 40 fps donde el juego daba 44). Con generación de fotogramas limita los fotogramas propios del juego; se muestran el doble.
 
 ## Rendimiento y memoria de vídeo
 

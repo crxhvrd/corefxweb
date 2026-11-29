@@ -59,7 +59,7 @@ Modern anti-aliasing for Legacy: our own TAA on any card, NVIDIA DLSS, AMD FSR 3
 
 ### Frame generation and low latency {legacy}
 
-A generated frame between each two the game renders: AMD FSR, Intel XeSS with XeLL, or NVIDIA DLSS on RTX 40 series and newer (up to four frames shown per rendered one on RTX 50). **Low Latency** turns on NVIDIA Reflex or AMD Anti-Lag 2 for less input lag. On Enhanced, frame generation is the game's own setting.
+A generated frame between each two the game renders: AMD FSR, Intel XeSS with XeLL, or NVIDIA DLSS on RTX 40 series and newer (up to four frames shown per rendered one on RTX 50). **Low Latency** turns on NVIDIA Reflex or AMD Anti-Lag 2, and **Frame Rate Cap** holds the game to a frame rate you set: a little below what your card manages, it cuts input lag. Both are in the Latency card and work with or without frame generation. On Enhanced, frame generation is the game's own setting.
 
 @where Upscaling > Frame Generation
 

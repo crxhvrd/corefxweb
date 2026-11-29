@@ -42,7 +42,7 @@ Still stuck? Ask on our [Discord](https://discord.gg/jK4SRmBqYt) and bring what 
 - Turn on **Performance Mode** in the Ray Tracing tab and **Performance Mode** in Sky > Volumetric Clouds.
 - **Options > Video Memory** shows how much video memory the game is using. If it says the game is over its budget, the frame rate suffers until memory is freed: lower texture settings or turn features off.
 - **Legacy:** keep **Fit Texture Budget to VRAM** on (the default). It stops the game's textures and CoreFX together from overflowing the card, which is what makes the frame rate fall and never recover. On a 4 GB card it means FiveM's Extended Texture Budget slider has no effect.
-- **Low Latency** costs frames in this game: about a sixth fewer for about a third less lag. Leave it off if frame rate matters more.
+- For less input lag, turn on **Frame Rate Cap** (Upscaling > Latency) a little below your usual frame rate. **Low Latency** alone changes little in this game.
 - On Legacy, DLSS, FSR or XeSS with Frame Scaling below 1.000 renders smaller and usually raises the frame rate. Frame generation is best from about 60 fps up.
 
 ## DLSS, FSR or XeSS doesn't start (Legacy)
@@ -58,7 +58,6 @@ The **Running now** line under Anti-Aliasing says what actually drew the last fr
 - Set the game's **Screen Type** to **Windowed Borderless**. Exclusive fullscreen does not work with it.
 - If the menu says the swap chain **could not be made**, turn off Windows 11's **Optimizations for windowed games** (Windows Settings > System > Display > Graphics > Advanced graphics settings, or just for GTA5.exe in the app list there) and restart the game.
 - **NVIDIA DLSS** frame generation needs an RTX 40 series card or newer and a recent driver. AMD FSR and Intel XeSS run on any recent card.
-- **Intel XeSS** frame generation does not run while RivaTuner Statistics Server (RTSS, also part of MSI Afterburner) is running: its overlay crashes the game over it. Close RTSS, or use AMD FSR frame generation, which works with it.
 - It pauses while the menu is open, and it needs the ReShade that comes with CoreFX (see the next item).
 
 ## "CoreFX: this is not CoreFX's ReShade"
@@ -95,7 +94,6 @@ ReShade5=ID:XXXXXX acknowledged that ReShade 5.x has a bug that will lead to gam
 ## The game crashes
 
 - Take out everything else first: other ReShade or ENB files, other graphics or upscaler mods, ASI mods that may not be updated for your game version (ScriptHookV and trainers break after game updates). Then add them back one at a time.
-- Legacy with Intel XeSS frame generation: close RTSS / MSI Afterburner's overlay (see **Frame generation doesn't start**).
 - Turn the High and Extreme features off to see whether one of them is the cause, then bring them back.
 - On FiveM, keep the crash report FiveM offers to save, and send it to us with the logs below.
 

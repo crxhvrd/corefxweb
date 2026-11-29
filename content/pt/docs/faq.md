@@ -53,7 +53,7 @@ Abra a aba Upscaling da janela CoreFX Addon e coloque o Anti-Aliasing em DLSS, F
 
 ## O Legacy tem geração de quadros?
 
-Sim: AMD FSR, Intel XeSS ou NVIDIA DLSS (série RTX 40 e mais novas), em Upscaling > Frame Generation na janela CoreFX Addon. Coloque o Screen Type do jogo em Windowed Borderless. O Low Latency, ao lado, liga o NVIDIA Reflex ou o AMD Anti-Lag 2. No Enhanced, a geração de quadros fica nas configurações gráficas do próprio jogo.
+Sim: AMD FSR, Intel XeSS ou NVIDIA DLSS (série RTX 40 e mais novas), em Upscaling > Frame Generation na janela CoreFX Addon. Coloque o Screen Type do jogo em Windowed Borderless. O Low Latency (NVIDIA Reflex ou AMD Anti-Lag 2) e o Frame Rate Cap ficam no cartão Latency da mesma aba, com ou sem geração de quadros. No Enhanced, a geração de quadros fica nas configurações gráficas do próprio jogo.
 
 ## Algo está errado. Por onde começo?
 

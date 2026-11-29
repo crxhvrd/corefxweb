@@ -53,7 +53,7 @@ Abre la pestaña Upscaling de la ventana CoreFX Addon y pon Anti-Aliasing en DLS
 
 ## ¿Legacy tiene generación de fotogramas?
 
-Sí: AMD FSR, Intel XeSS o NVIDIA DLSS (serie RTX 40 y posteriores), en Upscaling > Frame Generation en la ventana CoreFX Addon. Pon el Screen Type del juego en Windowed Borderless. Low Latency, al lado, activa NVIDIA Reflex o AMD Anti-Lag 2. En Enhanced, la generación de fotogramas está en los ajustes gráficos propios del juego.
+Sí: AMD FSR, Intel XeSS o NVIDIA DLSS (serie RTX 40 y posteriores), en Upscaling > Frame Generation en la ventana CoreFX Addon. Pon el Screen Type del juego en Windowed Borderless. Low Latency (NVIDIA Reflex o AMD Anti-Lag 2) y Frame Rate Cap están en la tarjeta Latency de la misma pestaña, con o sin generación de fotogramas. En Enhanced, la generación de fotogramas está en los ajustes gráficos propios del juego.
 
 ## Algo va mal. ¿Por dónde empiezo?
 

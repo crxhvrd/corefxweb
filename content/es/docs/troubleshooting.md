@@ -42,7 +42,7 @@ Busca abajo lo que ves. Cuando algo va mal, CoreFX normalmente lo dice él mismo
 - Activa **Performance Mode** en la pestaña Ray Tracing y **Performance Mode** en Sky > Volumetric Clouds.
 - **Options > Video Memory** muestra cuánta memoria de vídeo usa el juego. Si dice que el juego se pasa de su presupuesto, la tasa de fotogramas se resiente hasta que se libere memoria: baja los ajustes de texturas o desactiva funciones.
 - **Legacy:** deja **Fit Texture Budget to VRAM** activado (por defecto). Impide que las texturas del juego y CoreFX juntos desborden la tarjeta, que es lo que hace que la tasa de fotogramas caiga y no se recupere. En una tarjeta de 4 GB significa que el control Extended Texture Budget de FiveM no tiene efecto.
-- **Low Latency** cuesta fotogramas en este juego: alrededor de un sexto menos a cambio de alrededor de un tercio menos de retraso. Déjalo desactivado si te importa más la tasa de fotogramas.
+- Para menos retraso de entrada, activa **Frame Rate Cap** (Upscaling > Latency) un poco por debajo de tu tasa de fotogramas habitual. **Low Latency** por sí solo cambia poco en este juego.
 - En Legacy, DLSS, FSR o XeSS con Frame Scaling por debajo de 1.000 renderizan más pequeño y normalmente suben la tasa de fotogramas. La generación de fotogramas funciona mejor a partir de unos 60 fps.
 
 ## DLSS, FSR o XeSS no arranca (Legacy)
@@ -58,7 +58,6 @@ La línea **Running now** bajo Anti-Aliasing dice qué dibujó realmente el últ
 - Pon el **Screen Type** del juego en **Windowed Borderless**. La pantalla completa exclusiva no funciona con ella.
 - Si el menú dice que la swap chain **could not be made**, desactiva las **Optimizaciones para juegos en ventana** de Windows 11 (Configuración de Windows > Sistema > Pantalla > Gráficos > Configuración de gráficos avanzada, o solo para GTA5.exe en la lista de aplicaciones de ahí) y reinicia el juego.
 - La generación de fotogramas de **NVIDIA DLSS** necesita una tarjeta de la serie RTX 40 o posterior y un controlador reciente. AMD FSR e Intel XeSS funcionan en cualquier tarjeta reciente.
-- La generación de fotogramas de **Intel XeSS** no funciona mientras RivaTuner Statistics Server (RTSS, también parte de MSI Afterburner) está en ejecución: su overlay cierra el juego por culpa de ella. Cierra RTSS, o usa la generación de fotogramas de AMD FSR, que sí funciona con él.
 - Se pausa mientras el menú está abierto, y necesita el ReShade que viene con CoreFX (consulta el siguiente punto).
 
 ## "CoreFX: this is not CoreFX's ReShade"
@@ -95,7 +94,6 @@ ReShade5=ID:XXXXXX acknowledged that ReShade 5.x has a bug that will lead to gam
 ## El juego se cierra
 
 - Primero quita todo lo demás: otros archivos de ReShade o ENB, otros mods gráficos o de escalado, mods ASI que quizá no estén actualizados para tu versión del juego (ScriptHookV y los trainers dejan de funcionar tras las actualizaciones del juego). Luego vuelve a añadirlos de uno en uno.
-- Legacy con la generación de fotogramas de Intel XeSS: cierra el overlay de RTSS / MSI Afterburner (consulta **La generación de fotogramas no arranca**).
 - Desactiva las funciones High y Extreme para ver si alguna es la causa, y luego vuelve a activarlas.
 - En FiveM, guarda el informe de error que FiveM ofrece guardar y envíanoslo con los registros de abajo.
 

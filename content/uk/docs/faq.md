@@ -53,7 +53,7 @@ FXPT побудований за тим самим рецептом, що й т�
 
 ## Чи є в Legacy генерація кадрів?
 
-Так: AMD FSR, Intel XeSS або NVIDIA DLSS (RTX 40-ї серії й новіші), в Upscaling > Frame Generation у вікні CoreFX Addon. Виставте Screen Type у грі на Windowed Borderless. Low Latency поруч вмикає NVIDIA Reflex або AMD Anti-Lag 2. В Enhanced генерація кадрів — у власних графічних налаштуваннях гри.
+Так: AMD FSR, Intel XeSS або NVIDIA DLSS (RTX 40-ї серії й новіші), в Upscaling > Frame Generation у вікні CoreFX Addon. Виставте Screen Type у грі на Windowed Borderless. Low Latency (NVIDIA Reflex або AMD Anti-Lag 2) і Frame Rate Cap — у картці Latency на тій самій вкладці, з генерацією кадрів чи без неї. В Enhanced генерація кадрів — у власних графічних налаштуваннях гри.
 
 ## Щось не так. З чого почати?
 

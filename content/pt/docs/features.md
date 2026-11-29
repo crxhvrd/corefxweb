@@ -59,7 +59,7 @@ Anti-aliasing moderno para o Legacy: o nosso próprio TAA em qualquer placa, NVI
 
 ### Geração de quadros e baixa latência {legacy}
 
-Um quadro gerado entre cada dois que o jogo renderiza: AMD FSR, Intel XeSS com XeLL, ou NVIDIA DLSS na série RTX 40 e mais novas (até quatro quadros exibidos por quadro renderizado na RTX 50). O **Low Latency** liga o NVIDIA Reflex ou o AMD Anti-Lag 2 para reduzir o input lag. No Enhanced, a geração de quadros é uma configuração do próprio jogo.
+Um quadro gerado entre cada dois que o jogo renderiza: AMD FSR, Intel XeSS com XeLL, ou NVIDIA DLSS na série RTX 40 e mais novas (até quatro quadros exibidos por quadro renderizado na RTX 50). O **Low Latency** liga o NVIDIA Reflex ou o AMD Anti-Lag 2, e o **Frame Rate Cap** segura o jogo na taxa de quadros que você escolher: um pouco abaixo do que a sua placa alcança, ele reduz o input lag. Os dois ficam no cartão Latency e funcionam com ou sem geração de quadros. No Enhanced, a geração de quadros é uma configuração do próprio jogo.
 
 @where Upscaling > Frame Generation
 

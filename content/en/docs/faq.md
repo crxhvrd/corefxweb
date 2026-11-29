@@ -53,7 +53,7 @@ Open the Upscaling tab of the CoreFX Addon window and set Anti-Aliasing to DLSS,
 
 ## Does Legacy have frame generation?
 
-Yes: AMD FSR, Intel XeSS or NVIDIA DLSS (RTX 40 series and newer), under Upscaling > Frame Generation in the CoreFX Addon window. Set the game's Screen Type to Windowed Borderless. Low Latency next to it turns on NVIDIA Reflex or AMD Anti-Lag 2. On Enhanced, frame generation is in the game's own graphics settings.
+Yes: AMD FSR, Intel XeSS or NVIDIA DLSS (RTX 40 series and newer), under Upscaling > Frame Generation in the CoreFX Addon window. Set the game's Screen Type to Windowed Borderless. Low Latency (NVIDIA Reflex or AMD Anti-Lag 2) and a Frame Rate Cap are in the Latency card on the same tab, with or without frame generation. On Enhanced, frame generation is in the game's own graphics settings.
 
 ## Something is wrong. Where do I start?
 

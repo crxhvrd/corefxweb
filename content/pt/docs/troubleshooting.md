@@ -42,7 +42,7 @@ Ainda travado? Pergunte no nosso [Discord](https://discord.gg/jK4SRmBqYt) e leve
 - Ligue o **Performance Mode** na aba Ray Tracing e o **Performance Mode** em Sky > Volumetric Clouds.
 - **Options > Video Memory** mostra quanta memória de vídeo o jogo está usando. Se disser que o jogo passou do orçamento, a taxa de quadros sofre até liberar memória: baixe as configurações de textura ou desligue recursos.
 - **Legacy:** deixe o **Fit Texture Budget to VRAM** ligado (o padrão). Ele impede que as texturas do jogo e o CoreFX juntos transbordem a placa, que é o que faz a taxa de quadros cair e nunca se recuperar. Numa placa de 4 GB isso quer dizer que o controle Extended Texture Budget do FiveM não tem efeito.
-- O **Low Latency** custa quadros neste jogo: cerca de um sexto a menos em troca de cerca de um terço a menos de lag. Deixe desligado se a taxa de quadros importa mais.
+- Para menos input lag, ligue o **Frame Rate Cap** (Upscaling > Latency) um pouco abaixo da sua taxa de quadros de costume. O **Low Latency** sozinho muda pouco neste jogo.
 - No Legacy, DLSS, FSR ou XeSS com Frame Scaling abaixo de 1.000 renderizam menor e normalmente aumentam a taxa de quadros. A geração de quadros funciona melhor a partir de uns 60 fps.
 
 ## DLSS, FSR ou XeSS não inicia (Legacy)
@@ -58,7 +58,6 @@ A linha **Running now** embaixo do Anti-Aliasing diz o que realmente desenhou o 
 - Coloque o **Screen Type** do jogo em **Windowed Borderless**. Tela cheia exclusiva não funciona com ela.
 - Se o menu disser que a swap chain **could not be made**, desligue as **Otimizações para jogos em janela** do Windows 11 (Configurações do Windows > Sistema > Tela > Gráficos > Configurações gráficas avançadas, ou só para o GTA5.exe na lista de apps de lá) e reinicie o jogo.
 - A geração de quadros do **NVIDIA DLSS** precisa de uma placa da série RTX 40 ou mais nova e de um driver recente. AMD FSR e Intel XeSS rodam em qualquer placa recente.
-- A geração de quadros do **Intel XeSS** não funciona enquanto o RivaTuner Statistics Server (RTSS, que também faz parte do MSI Afterburner) está rodando: o overlay dele faz o jogo fechar por causa dela. Feche o RTSS, ou use a geração de quadros do AMD FSR, que funciona com ele.
 - Ela pausa enquanto o menu está aberto, e precisa do ReShade que vem com o CoreFX (veja o próximo item).
 
 ## "CoreFX: this is not CoreFX's ReShade"
@@ -95,7 +94,6 @@ ReShade5=ID:XXXXXX acknowledged that ReShade 5.x has a bug that will lead to gam
 ## O jogo fecha (crash)
 
 - Primeiro tire todo o resto: outros arquivos de ReShade ou ENB, outros mods gráficos ou de upscaling, mods ASI que talvez não estejam atualizados para a sua versão do jogo (o ScriptHookV e os trainers quebram depois das atualizações do jogo). Depois coloque de volta um de cada vez.
-- Legacy com a geração de quadros do Intel XeSS: feche o overlay do RTSS / MSI Afterburner (veja **A geração de quadros não inicia**).
 - Desligue os recursos High e Extreme para ver se algum deles é a causa, e depois ligue de volta.
 - No FiveM, guarde o relatório de crash que o FiveM oferece para salvar e mande para a gente junto com os logs abaixo.
 

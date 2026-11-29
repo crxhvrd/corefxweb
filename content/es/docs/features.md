@@ -59,7 +59,7 @@ Antialiasing moderno para Legacy: nuestro propio TAA en cualquier tarjeta, NVIDI
 
 ### Generación de fotogramas y baja latencia {legacy}
 
-Un fotograma generado entre cada dos que renderiza el juego: AMD FSR, Intel XeSS con XeLL o NVIDIA DLSS en la serie RTX 40 y posteriores (hasta cuatro fotogramas mostrados por cada renderizado en RTX 50). **Low Latency** activa NVIDIA Reflex o AMD Anti-Lag 2 para reducir el retraso de entrada. En Enhanced, la generación de fotogramas es un ajuste propio del juego.
+Un fotograma generado entre cada dos que renderiza el juego: AMD FSR, Intel XeSS con XeLL o NVIDIA DLSS en la serie RTX 40 y posteriores (hasta cuatro fotogramas mostrados por cada renderizado en RTX 50). **Low Latency** activa NVIDIA Reflex o AMD Anti-Lag 2, y **Frame Rate Cap** mantiene el juego en la tasa de fotogramas que elijas: un poco por debajo de lo que alcanza tu tarjeta, reduce el retraso de entrada. Ambos están en la tarjeta Latency y funcionan con o sin generación de fotogramas. En Enhanced, la generación de fotogramas es un ajuste propio del juego.
 
 @where Upscaling > Frame Generation
 

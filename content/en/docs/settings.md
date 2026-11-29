@@ -15,7 +15,7 @@ Every CoreFX effect is toggled and tuned from one place: the **CoreFX Addon** wi
 
 Applies to Legacy Singleplayer and Legacy FiveM. The menu has ten tabs.
 - **Ray Tracing** — Ray Tracing: **Vanilla** or **FXRT**, a switch for each part of FXRT, and Performance Mode. See **FXRT** below.
-- **Upscaling** — Anti-Aliasing, and Frame Generation with Low Latency (see **Anti-aliasing and upscaling** and **Frame generation** below).
+- **Upscaling** — Anti-Aliasing, Frame Generation, and Latency (Low Latency, Frame Rate Cap) (see **Anti-aliasing and upscaling** and **Frame generation** below).
 - **Reflections** — Screen-Space Reflections and Wet Surfaces.
 - **Vehicles & Peds** — Vehicle Paint RGB Fixes (paint comes out as the colour you picked in the RGB picker, instead of the game's far brighter version), vehicle raindrops, metallic flakes, orange peel, Wheel Motion Blur, and Vehicle Lights: an overall emissive brightness slider plus per-type sliders for headlights, taillights, indicators, brake lights, reverse lights, full beam, signs and sirens. Also ped and weapon raindrops.
 - **Lighting** — coronas; streetlight recolouring with lamp and shaft/fog strength and colour, three configurable colour bands, and Streetlight Specular (the streak a lamp leaves on the road, sharper and brighter when it is wet); Detail Shadows and Sun Contact Shadows.
@@ -79,12 +79,14 @@ The **Running now** line under Anti-Aliasing shows what actually drew the last f
 
 **Frame Generation** in the Upscaling tab makes a frame between each two the game renders, so about twice as many reach the screen. It works with every anti-aliasing choice.
 - **AMD FSR** — any recent card. Keeps the HUD out of the made frames (not in HDR).
-- **Intel XeSS** — any recent card, with Intel's XeLL latency reduction, which comes on with it. It does not run while RivaTuner Statistics Server (RTSS) is running.
+- **Intel XeSS** — any recent card, with Intel's XeLL latency reduction, which comes on with it.
 - **NVIDIA DLSS** — RTX 40 series and newer. On an RTX 50, **Frames Shown** goes up to 4x.
 
 Frame generation needs the game's **Screen Type** set to **Windowed Borderless**, adds some input lag, and pauses while the menu is open. It is at its best from about 60 fps up.
 
-**Low Latency** (Off, On, On + Boost) turns on NVIDIA Reflex or AMD Anti-Lag 2, so frames do not queue up. It costs frames in this game: in our tests about a third less lag for about a sixth fewer frames. On + Boost keeps an NVIDIA card at full clocks. While frame generation runs, it keeps the latency down itself.
+The **Latency** card beside it works with or without frame generation, whatever the anti-aliasing:
+- **Low Latency** (Off, On, On + Boost) turns on NVIDIA Reflex or AMD Anti-Lag 2, so frames do not queue up. GTA V already keeps few frames queued, so in our tests it changed the lag very little either way, and it costs no frames. On + Boost keeps an NVIDIA card at full clocks. While frame generation runs, frame generation keeps the latency down itself.
+- **Frame Rate Cap** (off by default; 120 fps when turned on) holds the game to at most the frame rate set under **Cap**. Set it a little below what your card manages: the card is then never full, frames stop waiting for it, and input lag drops (in our tests about a quarter less with a 40 fps cap where the game managed 44). With frame generation it caps the game's own frames; twice as many are shown.
 
 ## Performance and video memory
 
