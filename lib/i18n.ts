@@ -1,7 +1,7 @@
 // The site's languages. English lives at the root (corefx.me/...), every other
 // language under its own prefix (corefx.me/ru/...). Legal pages stay English only.
 
-export const LOCALES = ['en', 'uk', 'ru'] as const;
+export const LOCALES = ['en', 'uk', 'ru', 'es', 'pt'] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'en';
 export const OTHER_LOCALES = LOCALES.filter((l) => l !== DEFAULT_LOCALE) as Exclude<Locale, 'en'>[];
@@ -10,14 +10,18 @@ export const OTHER_LOCALES = LOCALES.filter((l) => l !== DEFAULT_LOCALE) as Excl
 export const LOCALE_NAMES: Record<Locale, string> = {
     en: 'English',
     uk: 'Українська',
-    ru: 'Русский'
+    ru: 'Русский',
+    es: 'Español',
+    pt: 'Português'
 };
 
 /** BCP 47 tags for <html lang> and hreflang. */
 export const LOCALE_TAGS: Record<Locale, string> = {
     en: 'en',
     uk: 'uk',
-    ru: 'ru'
+    ru: 'ru',
+    es: 'es',
+    pt: 'pt-BR'
 };
 
 /** Pages that exist in every language. Anything else (licence, notices, partners) is English only. */

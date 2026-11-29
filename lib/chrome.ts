@@ -4,6 +4,8 @@ import { usePathname } from 'next/navigation';
 import en from '@/content/en/chrome.json';
 import uk from '@/content/uk/chrome.json';
 import ru from '@/content/ru/chrome.json';
+import es from '@/content/es/chrome.json';
+import pt from '@/content/pt/chrome.json';
 import { splitPath, type Locale } from '@/lib/i18n';
 import { mergeText } from '@/lib/merge';
 
@@ -12,7 +14,7 @@ import { mergeText } from '@/lib/merge';
 
 export type Chrome = typeof en;
 
-const ALL: Record<Locale, unknown> = { en, uk, ru };
+const ALL: Record<Locale, unknown> = { en, uk, ru, es, pt };
 const cache = new Map<Locale, Chrome>();
 
 export function chromeFor(locale: Locale): Chrome {

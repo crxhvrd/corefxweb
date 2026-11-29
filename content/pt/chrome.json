@@ -1,0 +1,54 @@
+{
+  "skip": "Pular para o conteúdo",
+  "nav": {
+    "work": "Trabalho",
+    "gallery": "Galeria",
+    "devblog": "Dev Blog",
+    "docs": "Docs",
+    "about": "Sobre",
+    "download": "Baixar",
+    "home": "Início do CoreFX",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "language": "Idioma"
+  },
+  "footer": {
+    "tagline": "CoreFX, da βeta",
+    "business": "Propostas comerciais:",
+    "copyright": "Copyright © CRXHVRD 2026. Todos os direitos reservados.",
+    "madeBy": "Site feito com carinho por [Hrishikesh](https://hrishiportv2.vercel.app)",
+    "videoBy": "Vídeo de fundo: [Hyuki](https://www.youtube.com/@Hyuki)",
+    "groups": { "corefx": "corefx", "help": "ajuda", "elsewhere": "em outros lugares", "legal": "legal" },
+    "links": {
+      "work": "Trabalho",
+      "gallery": "Galeria",
+      "devblog": "Dev Blog",
+      "about": "Sobre",
+      "docs": "Documentação",
+      "troubleshooting": "Solução de problemas",
+      "faq": "Perguntas frequentes",
+      "licence": "Licença",
+      "notices": "Avisos de terceiros",
+      "partners": "Parceiros"
+    },
+    "legalNote": "Os textos legais estão disponíveis apenas em inglês."
+  },
+  "download": {
+    "label": "download",
+    "title": "Como conseguir o CoreFX",
+    "steps": [
+      "1. Crie uma conta gratuita no nosso Patreon. As duas versões **Singleplayer**, Legacy e Enhanced, ficam disponíveis sem custo assim que você entra com a assinatura gratuita. A versão **Legacy FiveM** está no nível de US$ 5.",
+      "2. Assine a página do CoreFX e abra qualquer post que anuncie uma atualização do CoreFX para ver os links de download mais recentes. O nível de US$ 9 recebe as atualizações 10 dias antes de todo mundo.",
+      "3. Baixe o arquivo e siga as instruções de instalação da sua plataforma na [documentação do CoreFX](/docs/prerequisites)."
+    ],
+    "support": "**Apoiando a gente:** um nível pago do [Patreon](https://www.patreon.com/crxhvrd/membership) adiciona a versão para FiveM e o acesso antecipado às atualizações. Nenhum efeito visual fica bloqueado atrás dele; ele nos ajuda a continuar trabalhando no CoreFX.",
+    "licence": "Todo arquivo vem com a [licença de usuário final](/license) do CoreFX. Instalar o CoreFX significa aceitá-la.",
+    "button": "Abrir nosso Patreon ↗",
+    "close": "Fechar janela"
+  },
+  "banner": {
+    "text": "Este site também está disponível em português.",
+    "switch": "Mudar",
+    "dismiss": "Dispensar"
+  }
+}

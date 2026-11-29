@@ -2,12 +2,12 @@
 
 import { formatDistanceToNow, format } from 'date-fns';
 import { useEffect, useState, type ReactNode } from 'react';
-import { enGB, ru, uk } from 'date-fns/locale';
+import { enGB, es, ptBR, ru, uk } from 'date-fns/locale';
 import type { Ui } from '@/lib/content';
 import type { Locale } from '@/lib/i18n';
 import { rich } from '@/lib/rich';
 
-const DATE_LOCALES = { en: enGB, uk, ru };
+const DATE_LOCALES = { en: enGB, uk, ru, es, pt: ptBR };
 
 // Live source of truth for devblog posts. The GitHub Action commits the synced
 // JSON to the repo every few minutes; we read it straight from GitHub raw at

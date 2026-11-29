@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "title": "CoreFX para Grand Theft Auto V",
+    "description": "Uma reformulação visual de Grand Theft Auto V feita pela βeta: clima novo, nuvens e fumaça volumétricas, path tracing FXPT para o Enhanced e ray tracing FXRT para o Legacy."
+  },
+  "hero": {
+    "credit": "um projeto da βeta · gta v legacy + enhanced",
+    "name": "CoreFX",
+    "line": "é uma reformulação visual de Grand Theft Auto V",
+    "parts": [
+      "Ele é feito pela *βeta*, uma comunidade do Discord que surgiu em 2021 em torno da cena de filmes no GTA V, e está em desenvolvimento desde *fevereiro de 2023*.",
+      "Ele reformula o *sistema de clima*, traz *nuvens e fumaça volumétricas*, refaz *texturas gráficas* e adiciona recursos novos aos *próprios shaders do jogo*.",
+      "O Enhanced ganha o *FXPT*, nosso próprio path tracing. O Legacy ganha o *FXRT*, ray tracing de verdade para um jogo que nunca teve, junto com *DLSS e FSR*.",
+      "Duas versões: *Legacy* para o jogo original e *Enhanced* para o que tem ray tracing. O Legacy também roda no FiveM; uma versão para servidores e o Enhanced FiveM estão a caminho.",
+      "As duas versões singleplayer *não custam nada*: entre no Patreon pelo nível gratuito, abra o post da última atualização e os links estão lá. A versão para FiveM está no nível de US$ 5. Comece por *Baixar*, lá em cima.",
+      "A *documentação* cobre a instalação em cada plataforma, o *Dev Blog* acompanha o que mudou e o *Discord* é onde ficam o suporte e as novidades."
+    ],
+    "download": {
+      "label": "Baixar",
+      "title": "Baixar o CoreFX",
+      "note": "grátis no singleplayer · legacy + enhanced"
+    },
+    "scroll": "Role para baixo"
+  },
+  "log": {
+    "label": "dev log",
+    "title": "No que estamos trabalhando",
+    "all": "Registro completo, direto do nosso Discord",
+    "video": "Vídeo novo no YouTube",
+    "update": "Atualização"
+  },
+  "work": {
+    "label": "trabalho",
+    "title": "O que já construímos",
+    "drag": "Arraste para comparar",
+    "features": {
+      "fxrt": {
+        "eyebrow": "legacy",
+        "title": "FXRT",
+        "lead": "Ray tracing por hardware de verdade (DXR) para o GTA V Legacy, um jogo que nunca teve isso, rodando no seu próprio dispositivo Direct3D 12 ao lado do renderizador DirectX 11 do jogo. Os raios são lançados contra a cena real, não só contra o que está na tela, então as sombras do sol e dos postes, a oclusão de ambiente, a luz rebatida e os reflexos se mantêm também para tudo que a câmera não vê. Cada parte tem o seu próprio botão.",
+        "note": "Desligado por padrão. Precisa de uma placa com ray tracing por hardware: RTX, ou RX 6000 e mais novas."
+      },
+      "fxpt": {
+        "eyebrow": "enhanced",
+        "title": "FXPT",
+        "lead": "Nosso próprio path tracer para o GTA V Enhanced. A luz do sol, do céu, dos postes, das placas e das janelas é traçada e continua rebatendo, então a cidade é iluminada pelo que realmente existe nela. Os reflexos também usam path tracing.",
+        "basis": "Segue a mesma receita do RT: Overdrive de Cyberpunk 2077, com path tracing: ReSTIR para a luz direta e a GI, um cache de radiância e reflexos com path tracing, sobre a pesquisa e a tecnologia da NVIDIA (ReSTIR, NRD, DLSS Ray Reconstruction; FSR Ray Regeneration na AMD). É a nossa própria implementação dentro do renderizador do GTA V.",
+        "note": "Desligado por padrão. É pesado: fizemos para uma RTX 5070 Ti ou RX 9070 XT para cima."
+      },
+      "clouds": {
+        "eyebrow": "legacy + enhanced",
+        "title": "Nuvens",
+        "lead": "Nuvens 3D de verdade, calculadas por raymarching pelo céu em vez de pintadas nele. Elas projetam sombras, deixam passar raios de luz e se iluminam nas tempestades. Cada clima tem as suas, desenhadas no CloudBuilder, um pequeno app que escrevemos e que vem com o CoreFX para você fazer as suas.",
+        "note": "O lado \"desligado\" aqui são as nuvens desligadas, não o céu original do jogo.",
+        "before": "Nuvens desligadas",
+        "after": "Nuvens",
+        "shots": {
+          "clouds_from_above": {
+            "title": "Nuvens 3D de verdade",
+            "text": "Formas que você pode sobrevoar e olhar por dentro."
+          },
+          "clouds_cockpit": {
+            "title": "Profundidade real",
+            "text": "Volumes reais em altitude real, então a vista da cabine tem profundidade e escala."
+          },
+          "clouds_sunlight": {
+            "title": "Iluminadas pelo sol",
+            "text": "As bordas brilham e os lados na sombra se apagam."
+          },
+          "clouds_reflections": {
+            "title": "Nos reflexos",
+            "text": "As mesmas nuvens aparecem no mar, com a cor da hora do dia."
+          }
+        }
+      },
+      "smoke": {
+        "eyebrow": "legacy + enhanced",
+        "title": "Fumaça",
+        "lead": "A fumaça dos burnouts e, se você quiser, também a do escapamento, dos sinalizadores e dos incêndios, como uma simulação ao vivo em vez de sprites chapados. Ela se move com o vento, envolve o carro e é iluminada através do seu próprio volume.",
+        "note": "Desligada por padrão, e só custa alguma coisa enquanto há fumaça.",
+        "before": "Sprites do jogo",
+        "after": "Fumaça",
+        "shots": {
+          "smoke_volume": {
+            "title": "Fumaça como volume real",
+            "text": "Ela ondula, se move com o vento e é iluminada através do seu próprio volume."
+          }
+        }
+      }
+    },
+    "play": "Reproduzir"
+  },
+  "gallery": {
+    "label": "galeria",
+    "title": "Imagens do jogo",
+    "all": "Todas",
+    "more": "Mostrar mais (faltam {n})",
+    "close": "Fechar",
+    "previous": "Anterior",
+    "next": "Próxima"
+  },
+  "about": {
+    "label": "sobre",
+    "title": "Quem faz o CoreFX",
+    "paragraphs": [
+      "O CoreFX é feito pela **βeta**, uma comunidade do Discord que se juntou em 2021 em torno da cena de filmes no GTA V. Estamos construindo o projeto desde fevereiro de 2023: nosso desenvolvedor principal trabalha da Ucrânia, com o apoio de pessoas do mundo todo. O clima, o trabalho com shaders, as nuvens, o FXPT e o FXRT são nossos, feitos sobre ferramentas abertas como ReShade e RenoDX, e vamos postando no que estamos trabalhando enquanto isso acontece.",
+      "**Como conseguir.** As duas versões singleplayer, Legacy e Enhanced, são gratuitas: entre no nosso Patreon pelo nível gratuito e abra o post da última atualização. A versão Legacy FiveM está no nível de US$ 5, e o nível de US$ 9 recebe cada atualização dez dias antes. Nenhum efeito fica bloqueado atrás de um nível. [Como baixar](#download).",
+      "**Instalação e ajuda.** A [documentação](/docs/prerequisites) cobre cada versão, cada configuração e os [problemas mais comuns](/docs/troubleshooting). Para qualquer outra coisa, venha perguntar no nosso [Discord](https://discord.gg/jK4SRmBqYt): é lá que ficam o suporte e as novidades."
+    ],
+    "team": {
+      "label": "a equipe",
+      "aka": "também conhecido como",
+      "roles": {
+        "graphics": "desenvolvimento gráfico",
+        "research": "pesquisa",
+        "movies": "filmes"
+      }
+    }
+  },
+  "other": {
+    "label": "além do corefx",
+    "title": "Outras coisas que fazemos",
+    "side": "projetos paralelos",
+    "mods": "Mods menores para GTA V, no GTA5-Mods",
+    "github": "Nosso código, no GitHub",
+    "games": "outros jogos",
+    "soon": "em breve"
+  },
+  "docs": {
+    "label": "docs",
+    "sections": {
+      "features": "Recursos",
+      "prerequisites": "Requisitos",
+      "installation": "Instalação",
+      "settings": "Configurações dos shaders",
+      "troubleshooting": "Solução de problemas",
+      "faq": "Perguntas frequentes"
+    },
+    "install": {
+      "singleplayer": "Legacy Singleplayer",
+      "enhanced": "Enhanced Singleplayer",
+      "fivem": "Legacy FiveM",
+      "fivem-server": "Legacy FiveM ServerSide",
+      "enhanced-fivem": "Enhanced FiveM"
+    },
+    "installTitle": "Instalação",
+    "ask": "Pergunte no Discord ↗",
+    "devblog": "Dev Blog",
+    "where": "Onde",
+    "meta": {
+      "features": "O que o CoreFX faz no GTA V Legacy e Enhanced, e onde cada recurso fica no menu.",
+      "prerequisites": "O hardware, o software e as configurações do jogo que o CoreFX precisa, para Legacy e Enhanced.",
+      "settings": "Cada aba e cada configuração do menu CoreFX Addon: FXRT, FXPT, anti-aliasing, geração de quadros, nuvens, fumaça e HDR.",
+      "troubleshooting": "Soluções organizadas pelo que você vê, e cada aviso na tela do CoreFX explicado.",
+      "faq": "As perguntas mais feitas sobre o CoreFX.",
+      "install": "Como instalar, atualizar e remover o CoreFX para {name}.",
+      "installPrefix": "Instalação: {name}"
+    },
+    "metaSuffix": "Docs"
+  },
+  "devblog": {
+    "label": "dev log",
+    "title": "Dev Blog",
+    "intro": "Tudo o que postamos no canal de anúncios do nosso Discord, na hora. [Entre lá](https://discord.gg/jK4SRmBqYt) para conversar sobre isso.",
+    "empty": "Ainda não há posts.",
+    "emptyMore": "Volte depois do nosso próximo anúncio no Discord, ou [entre no Discord](https://discord.gg/jK4SRmBqYt) para ver ao vivo.",
+    "note": "Os posts aparecem como os escrevemos no Discord, em inglês.",
+    "edited": "(editado)",
+    "attachment": "Anexo",
+    "description": "Tudo o que a equipe do CoreFX posta no canal de anúncios do seu Discord."
+  }
+}
