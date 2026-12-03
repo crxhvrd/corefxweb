@@ -53,13 +53,13 @@
     "content": "@everyone Updated CoreFX to version 1.4.0.2 (Legacy/Enhanced)\n\nAdded RT Reflections to Legacy, fixed critical VRAM bugs that can lead to fps deadlocks, improved CoreFX menu and TAA integration. \n\nWe hit a wall of 2013 game engine with 1.4, this is why performance dropped so much. Not because of bad optimizations, but because the game (talking about Legacy) can't handle such shenanigans with it's engine. In 1.4.0.2 we hope to provide smoother experience for everyone, we did a big job on optimizing CPU/VRAM consumption so less people will hit such wall on their PCs.\n\nAlso a comparison between FXRT off and FXRT on with new RT Reflections. You can now toggle each part of FXRT separately, and enable performance mode to win some fps.\n\nAbout RT Reflections, this is only the first version of them, don't expect the same look from Enhanced version of the game, a lot of elements are still screen space. But is it better than SSR? Absolutely, and worth to try.",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1570813126801227958/image.png?ex=6b10d8f9&is=6b0f8779&hm=171986ad832953c45bceff66f5a1deea230012ee0e73ce4aeb369be31fc647bb&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1570813126801227958/image.png?ex=6b122a79&is=6b10d8f9&hm=7aafdb212bfd01cdd214feaab6ed08465113cbaea430e54c8cb9c8f365a42a0d&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1570813127312937000/image.png?ex=6b10d8f9&is=6b0f8779&hm=6527f92d3265b8a54f4c678c8f883e06347787807679660eefbb799a2684c291&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1570813127312937000/image.png?ex=6b122a79&is=6b10d8f9&hm=27624ff45622cc834b0d21fe7a0023dc4792b1345dacb1c3ef61732ab4f41b47&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
@@ -75,7 +75,7 @@
     "content": "@CoreFX RT Reflections in Legacy FXRT, early proof of concept",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1570374377063841792/Grand_Theft_Auto_V_2026.11.12_-_11.46.00.01.mp4?ex=6b1091db&is=6b0f405b&hm=b0a1ea19c3d2e53512396b360d3f31150c87033e4ea8ab8091869456d4709744&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1570374377063841792/Grand_Theft_Auto_V_2026.11.12_-_11.46.00.01.mp4?ex=6b128c1b&is=6b113a9b&hm=0d77de175d4529c02dbe6d836a6102cd251bf5e1cb6a7b83bcfcbd1b4eac5f78&",
         "contentType": "video/mp4",
         "width": 1920,
         "height": 1080
@@ -139,61 +139,61 @@
     "content": "@everyone \n\n# CoreFX 1.4 10-Day Early Access for Testers will start in few hours",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233302195642418/15_fxpt_overview.png?ex=6b10aa6e&is=6b0f58ee&hm=a8036448e8f38fe9f736dafeca9fb4a2de0ef6363d94bfdda974440cec834a92&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233302195642418/15_fxpt_overview.png?ex=6b12a4ae&is=6b11532e&hm=d784468d83a840c6bc879614de55baaf2232d4d8a0707df533b39d80274415b0&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233302895960194/19_fxrt_overview.png?ex=6b10aa6e&is=6b0f58ee&hm=b77b7ec2fb488fe040511867ae531a0144a7b8078f20d8a4c37adbdf0d3aa9e5&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233302895960194/19_fxrt_overview.png?ex=6b12a4ae&is=6b11532e&hm=1ed34a2a98ff61325e0af4254efb3e698171c9656fc9f7992636bfb92efa8be7&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233303617503292/16_clouds_overview.png?ex=6b10aa6e&is=6b0f58ee&hm=d4c52660e564d6e0864054cc575156d0951fbb2a99ec20b6b507059e875f0909&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233303617503292/16_clouds_overview.png?ex=6b12a4ae&is=6b11532e&hm=8fe19d626f59795729d5cd34c5f51cd3eb77fde8df4fd1c92b0fa33354c73e5b&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233304204710011/14_cloudbuilder.png?ex=6b10aa6e&is=6b0f58ee&hm=0dec7b8409e123911d27c44655aab49a0c1b553d543ecc15e7cfba793de0d914&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233304204710011/14_cloudbuilder.png?ex=6b12a4ae&is=6b11532e&hm=9d6a72d65859022f15c545a95bb48336b40ad731a7d4901217776c9755684088&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233305026924664/17_vanilla_denoisers.png?ex=6b10aa6f&is=6b0f58ef&hm=7b494bad550ac2fa749bd7008effa3a876205e43724092b528355292ad3b6f2e&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233305026924664/17_vanilla_denoisers.png?ex=6b12a4af&is=6b11532f&hm=e38c188e6f3be90ed72c3d864c400b361990c6b0906245bb50134028da9b2533&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233305773514955/12_motion_blur.png?ex=6b10aa6f&is=6b0f58ef&hm=1366703ef22a41b84d432031545a2cfa50c1413c424aaba5f06a9b0b56687457&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233305773514955/12_motion_blur.png?ex=6b12a4af&is=6b11532f&hm=721bc41eb01a85c59dc94507870cb6bce17a715dc6f941c9a61fde230c16e548&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233306570170459/13_smoke_burnout.png?ex=6b10aa6f&is=6b0f58ef&hm=14b5cc5b328415c6e311b1ed20a6bc26f341b0ec11ab612ef5e284c98a164ec3&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233306570170459/13_smoke_burnout.png?ex=6b12a4af&is=6b11532f&hm=a8979e51c31d1e25536d495ff25e072a9487974d52d5434c659bf6b60104a4b3&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233307182661702/20_legacy_aa.png?ex=6b10aa6f&is=6b0f58ef&hm=cc2b95f4191ad669f663f5b93b2c770e9e6b125f97285b0b4f868bd70affac03&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233307182661702/20_legacy_aa.png?ex=6b12a4af&is=6b11532f&hm=31df8fded647d07ab34875d69756c4211208448239fe737ca53c3f6cc5e1ac43&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233307879051354/18_screen_reflections.png?ex=6b10aa6f&is=6b0f58ef&hm=50a4c8e66ba0290306998db7221301421b5cc1d131bfe25f397b7cf7bc6e40d8&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233307879051354/18_screen_reflections.png?ex=6b12a4af&is=6b11532f&hm=6f669971f29b8c6544a3fb6994f87d1e53b7f15658a196ffef16e9d22742bbf5&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233308675973150/corefx_features_and_fixes.png?ex=6b10aa6f&is=6b0f58ef&hm=ab898f26d7ea16a1ea557dfc8213aae51a296686414b5dc6f5e23f95248054ca&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566233308675973150/corefx_features_and_fixes.png?ex=6b12a4af&is=6b11532f&hm=4dbe0208be7fc90128eca6cbffc0b1680408ba54f52a92bdf3a1e326c27956b7&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
@@ -209,7 +209,7 @@
     "content": "",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566232800653484202/corefx_vertical_sequence.png?ex=6b10a9f6&is=6b0f5876&hm=6dbf450b9f87eff781fc150bf1e7860cb623aff055b9b353833927b518a1658f&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566232800653484202/corefx_vertical_sequence.png?ex=6b12a436&is=6b1152b6&hm=6d98338d596c5366898a3ef6a9ee8a7e9fd9bcd2c779fd0af29a274b23e89c77&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
@@ -225,13 +225,13 @@
     "content": "@CoreFX Ray Tracing, Upscaling and all the other features confirmed to work in FiveM",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566231247053922374/75531729-A53E-4362-9CFD-7D2F6AC2CDC5.png?ex=6b10a884&is=6b0f5704&hm=783fffebf92959f710a5aa95230ae18e1184e674951235be165c0d90ddd1091b&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566231247053922374/75531729-A53E-4362-9CFD-7D2F6AC2CDC5.png?ex=6b12a2c4&is=6b115144&hm=787b46889deb93c31bd2b35366cb604e202331e5ec8b5e17e645cd8e1f87c524&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566231247553040616/FEF0CFAA-5DC4-480B-B300-92AA8F89BB27.png?ex=6b10a884&is=6b0f5704&hm=4a5928b33cd7363745aad54e18f7dcc0edbd531fc423466078f63c3e87dd84ba&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1566231247553040616/FEF0CFAA-5DC4-480B-B300-92AA8F89BB27.png?ex=6b12a2c4&is=6b115144&hm=52c535d11e4291f4a3e578b7a0e948825a06cbc27179312f9bdcd2426337eee2&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
@@ -247,61 +247,61 @@
     "content": "@everyone  Hardware Ray Tracing for GTA 5 Legacy (before/after)\n\nCurrently implemented RT Shadows, RT Ambient Occlusion and RTGI which is spiced by NRD denoiser. This will be our last feature before public 1.4 test, which is coming in the next days.",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485943476195348/271590_20261029234938_1.png?ex=6b109566&is=6b0f43e6&hm=86818a9fa32747be7f61cfd911eb9967b49c6f3eb6d85edd76c5a82ec9172b33&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485943476195348/271590_20261029234938_1.png?ex=6b128fa6&is=6b113e26&hm=505e9ea60e4a8139b40059d5942da0e62cde79cf7b0b8343e05c0fc400521c64&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485944167989338/271590_20261029234946_1.png?ex=6b109566&is=6b0f43e6&hm=6418c701423a08c45f1df83129bad8919bb3690bd225d05ba50f2bbb537dfadd&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485944167989338/271590_20261029234946_1.png?ex=6b128fa6&is=6b113e26&hm=4c5fd80a6d3ea13c2b0be97cc9c7aba77cdaef98b7a00c94d76914a083def5de&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485944717447248/271590_20261029234747_1.png?ex=6b109566&is=6b0f43e6&hm=a3a0148a60bf7b389dccd8949031962b124dce9c7c9efbcea5870592578f9d30&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485944717447248/271590_20261029234747_1.png?ex=6b128fa6&is=6b113e26&hm=95b4b5be1a162a7d5af1ae1cd151260234433e611dd907691ad0daad1d975587&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485945745186846/271590_20261029234754_1.png?ex=6b109566&is=6b0f43e6&hm=5ca9f842132972eb987794b67d74bf77063c84d73bcf690cd86cd8ce97cf98ed&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485945745186846/271590_20261029234754_1.png?ex=6b128fa6&is=6b113e26&hm=1ad0595fe482ffdc9ad45d456f49ff0f6963443fc51d5e53406ea319cc018133&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485946579980478/271590_20261029235258_1.png?ex=6b109566&is=6b0f43e6&hm=38d9af2a1b95d42e1792f70ba16476a67bed1bfeabd22708db772bbf728bf70c&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485946579980478/271590_20261029235258_1.png?ex=6b128fa6&is=6b113e26&hm=df6d2f99d1c4a3a34640c50307bf31be6c65a5a2b4ee568ab2f4d9293129d04d&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485947661979749/271590_20261029235304_1.png?ex=6b109567&is=6b0f43e7&hm=d73acbcdc719670610c8aef9deb7428fdadde1d15664c1d5d139f045d7553be1&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485947661979749/271590_20261029235304_1.png?ex=6b128fa7&is=6b113e27&hm=4a9d7f33e0c18d81e867045ca74f9590ed374ce24a7124c74f0ed515a9e82ea5&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485948983058563/271590_20261029235736_1.png?ex=6b109567&is=6b0f43e7&hm=529f310b141d89cd4cd209076cbfc47a65569e7187a514f65763905d0dda3f33&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485948983058563/271590_20261029235736_1.png?ex=6b128fa7&is=6b113e27&hm=bea98148d7b39ff7929f69aeb69dcb5c96b55b656a6459822fcd7a2295947eb1&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485949851537578/271590_20261029235741_1.png?ex=6b109567&is=6b0f43e7&hm=e5797797413825f57aee582ecf552985008ea4cd0c5bcefcdb4ee838c0ef028d&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485949851537578/271590_20261029235741_1.png?ex=6b128fa7&is=6b113e27&hm=33d3c4ce899139281ca61244bcb32b0c83b359a60995c79840ab7ad44d33a9b7&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485950895923390/271590_20261030000125_1.png?ex=6b109568&is=6b0f43e8&hm=e5b8e684676163495d8381073ed40864fdbc173ee1a4c00457eb6679774bb1a6&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485950895923390/271590_20261030000125_1.png?ex=6b128fa8&is=6b113e28&hm=5a19df6a1037c703508fac3d62271d8eb1dc1f7d63c55c87603dd761c7ee68ca&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485951675801700/271590_20261030000132_1.png?ex=6b109568&is=6b0f43e8&hm=9bced9f2cced45a4079f75118c4fe7397718ab7adbcb8abc0e482a80ea4ddd50&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565485951675801700/271590_20261030000132_1.png?ex=6b128fa8&is=6b113e28&hm=f298ac4d924fa05c30dad2534eddc98d02918ed7c066b1121dd61b88d5f0e49a&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
@@ -317,7 +317,7 @@
     "content": "@CoreFX FSR 3.1 for GTA 5 Legacy",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565433547408547930/Grand_Theft_Auto_V_2026.10.29_-_20.33.22.02.mp4?ex=6b110d5a&is=6b0fbbda&hm=d6905046f086e3ccfed6b52c1c5df888fbd365433b57ad15376f0e4cb12d5704&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1565433547408547930/Grand_Theft_Auto_V_2026.10.29_-_20.33.22.02.mp4?ex=6b125eda&is=6b110d5a&hm=73a3a7a0dee34392ca8c82ecc280ea71e5c279a845409f5f897aadb468fb6a28&",
         "contentType": "video/mp4",
         "width": 1920,
         "height": 1080
@@ -333,7 +333,7 @@
     "content": "",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564832698361585724/image.png?ex=6b10d804&is=6b0f8684&hm=115b8ec4def5ae364024b98c8174eb9ad7bfc8efd79a6fc9bab0fbd8991e044e&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564832698361585724/image.png?ex=6b122984&is=6b10d804&hm=989e6c49501eda1534f8b0b282b50be33be4dda4688bead7b5f48fefc00d874d&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
@@ -349,19 +349,19 @@
     "content": "@CoreFX Legacy - per-object motion blur",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564832567176466563/image.png?ex=6b10d7e5&is=6b0f8665&hm=88ab013bf5189dfdbab51a317a0e663098838de2c009e6b37a868e23c4013411&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564832567176466563/image.png?ex=6b122965&is=6b10d7e5&hm=0bee8ea5d8f3cac1e3b4c300f9a222717b5cbf1f890db2032d41530226ee5b53&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564832567931179018/image.png?ex=6b10d7e5&is=6b0f8665&hm=615a1091208d5bedff861a227aa23b4138ea7db4fb11e7468529bf55a4165908&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564832567931179018/image.png?ex=6b122965&is=6b10d7e5&hm=e4db82cd25e6c8a9317d910dcb6204303e321b1050971c4a9b4d1082e5a9b642&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564832568732426351/image.png?ex=6b10d7e5&is=6b0f8665&hm=738b51097956aa9074044b5138ce538e1827be94c9f0cf641334152575177643&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564832568732426351/image.png?ex=6b122965&is=6b10d7e5&hm=7e6c2006995c569077bf74dfcd348880b41a0cc6443db33063e779c3278e20e1&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
@@ -377,55 +377,55 @@
     "content": "@CoreFX Vanilla Ray Tracing is also getting Ray Reconstruction, Ray Regeneration and NRD\n\nVanilla RT + Vanilla Denoiser / Vanilla RT + Ray Reconstruction / FXPT + Ray Reconstruction",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040008875118753/3240220_20261026001032_1.png?ex=6b1098c4&is=6b0f4744&hm=b92ea47ad48cf2e553878fb7c4b64f443f93e288561e89f4a19071f29f932794&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040008875118753/3240220_20261026001032_1.png?ex=6b129304&is=6b114184&hm=1679417407a30cc9915d9347e09c6fcac9cb77916ae8e0c76c78793fbfff8ee1&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040009583960204/3240220_20261026001039_1.png?ex=6b1098c4&is=6b0f4744&hm=fe986827554e0df649f36ab6b6c3fee6030f584d5e5cf52e2ae687cefb68a23d&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040009583960204/3240220_20261026001039_1.png?ex=6b129304&is=6b114184&hm=3efc259fae64cf9fdc0f022dc141e8865588ddd1c2dd7e4c16e6d9449613f7c6&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040010322284574/3240220_20261026001050_1.png?ex=6b1098c4&is=6b0f4744&hm=effde1820b097bda9d4697d9ccc210fb267e4409fd6cd1910e7d9c21534e0e4c&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040010322284574/3240220_20261026001050_1.png?ex=6b129304&is=6b114184&hm=25228351493e40deae5fd269ea6d554b2d2d6c7e91fa78afff53cbf40fef823b&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040011098226769/3240220_20261026001224_1.png?ex=6b1098c5&is=6b0f4745&hm=23691845998fd6f948e874634951008bc3ba5b3bf852b10b7d796d3107c22538&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040011098226769/3240220_20261026001224_1.png?ex=6b129305&is=6b114185&hm=5589c9ecf002a39f1e151f5765c4ef9ebaba28e6483b8e150a44b47c8288cf00&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040011857403924/3240220_20261026001230_1.png?ex=6b1098c5&is=6b0f4745&hm=2fc8eaa5aa25fb1eacebfcfb8f8400b0c656ea4499b7bcc81e89b1027e2075b7&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040011857403924/3240220_20261026001230_1.png?ex=6b129305&is=6b114185&hm=ebd598d3192698442246fedcee90bb473d782b622c89bf151c4605786057fe90&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040012654186537/3240220_20261026001237_1.png?ex=6b1098c5&is=6b0f4745&hm=33204fcc0e23a408f3ce1bf1b3e1078f6dfeebe13670bfed480071e5b3f3194f&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040012654186537/3240220_20261026001237_1.png?ex=6b129305&is=6b114185&hm=19d11fd4850e252be5f252ab7a0122a4891d076563a263ceea34c9d0339eb8b9&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040013354631348/3240220_20261026001602_1.png?ex=6b1098c5&is=6b0f4745&hm=14d5ae820eba5f5654ecffd0622fcc4ffae9224eba89db0b04bba86ed8e434dc&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040013354631348/3240220_20261026001602_1.png?ex=6b129305&is=6b114185&hm=449235b8e77d2c2332e1d946c75b2bf3f740907c163c927bf5cbf6cf14bea316&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040014067925012/3240220_20261026001609_1.png?ex=6b1098c5&is=6b0f4745&hm=7c00fddcbc9c2b15171db5ecf6740dd077e68f557fd9eb3de9efef3824f6d88b&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040014067925012/3240220_20261026001609_1.png?ex=6b129305&is=6b114185&hm=1359dab0b0b37eb467e00a7b69f787d61c2de52a72d605cbab5bf2ec9cb36881&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040014805999697/3240220_20261026001617_1.png?ex=6b1098c5&is=6b0f4745&hm=7d8b4f6762c420cf76dec19b079a362346feed9ecc63a54e1ccb3bbdfa6db6f0&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1564040014805999697/3240220_20261026001617_1.png?ex=6b129305&is=6b114185&hm=9a47bed7dcaf6b535cd836935f50e23e63a7e9de7455a9faf927dbd6bbe37be6&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
@@ -469,61 +469,61 @@
     "content": "@everyone An actual Microsoft Flight Simulator clouds, ported to Grand Theft Auto V. Still work in progress but screenshots are already impressive.\n\n1:1 Scaled, 17 different cloud styles starting with few cumulus right to stormy towering clouds that you can pick in any weather. You can create your own cloud design in CloudBuilder app and import the preset into CoreFX.\n\nEnhanced and Legacy, and this is a teaser to a big announcement of a future collaboration with another visual overhaul team, so stay tuned!",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345585910874192/3240220_20261010074601_1.png?ex=6b10f96c&is=6b0fa7ec&hm=da70fb5b193079f93c050a49f8090e600359d85b6a4b308202ca1db1212e8637&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345585910874192/3240220_20261010074601_1.png?ex=6b124aec&is=6b10f96c&hm=a57ebb6da9c6331435adfb4d193e36a7d029a02ae2112db7bdf5b9f7a12e093a&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345586816716880/3240220_20261010074624_1.png?ex=6b10f96c&is=6b0fa7ec&hm=aeea3cf013d85c93d33ce70f29c03e4b7a42718915d1153c54c1548bb77cd534&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345586816716880/3240220_20261010074624_1.png?ex=6b124aec&is=6b10f96c&hm=8d2f272f4e196bf43fbb0f64e0f60f5ab3ec218b3ca8b08601e7208f4628bbc5&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345588058099822/3240220_20261010074924_1.png?ex=6b10f96c&is=6b0fa7ec&hm=05caa17ced44c02fe234d9602c715e6b1ce0c4145f7f96df4cefa70662ca08c2&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345588058099822/3240220_20261010074924_1.png?ex=6b124aec&is=6b10f96c&hm=c6f9e1b3c0a40f5da9f2c92ffa6418c06d1d44a6bb13a42b36003b2bf6f2965b&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345589014405210/3240220_20261010075054_1.png?ex=6b10f96d&is=6b0fa7ed&hm=f2025a3c157588b2bc1b721fee2c4f06a64704125e465c8cc636c054fe7cf34c&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345589014405210/3240220_20261010075054_1.png?ex=6b124aed&is=6b10f96d&hm=104a1907987e2a67bf8ae1de123cc7cdbe32d8eceeddab9fa58d0b46a01aea50&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345590008578078/3240220_20261010075232_1.png?ex=6b10f96d&is=6b0fa7ed&hm=fd32c9d6aca28965361d0951aca72d70ad7a18eaae9c2af6a115f34461bbd2f7&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345590008578078/3240220_20261010075232_1.png?ex=6b124aed&is=6b10f96d&hm=425c7adf064faa76acf1a3ab47c7b615396778d71977a878fd0590cb52d552de&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345590981787689/3240220_20261010075358_1.png?ex=6b10f96d&is=6b0fa7ed&hm=b743e931236b05af5d56a8eb05989c29fa830a5a557bbe05cada43b58f1391de&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345590981787689/3240220_20261010075358_1.png?ex=6b124aed&is=6b10f96d&hm=ab05c33e18f7df1ff69acd9cab60d03ea89f22cadb8ef5c5adaa27785362b8cf&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345591841357906/3240220_20261010075443_1.png?ex=6b10f96d&is=6b0fa7ed&hm=a93d90d4779e6d921524343412b7bfcdbead0bc36f1e73d5b98154e750c68cfe&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345591841357906/3240220_20261010075443_1.png?ex=6b124aed&is=6b10f96d&hm=f2e2b53c0f2a3260d2e386900424d618288029ccfc92a794c369a900d904c0e9&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345592646803557/3240220_20261010075737_1.png?ex=6b10f96d&is=6b0fa7ed&hm=f0b4447d574b438c7114432aa6e2822152e4856b744848d619347f4ea5eb9247&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345592646803557/3240220_20261010075737_1.png?ex=6b124aed&is=6b10f96d&hm=c6a08d1b067a33838bea15790d6bbab9e3d62c7945c15face2bbab08b2594e0e&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345593565487145/3240220_20261010075939_1.png?ex=6b10f96e&is=6b0fa7ee&hm=52320bbe43bd467c8d8fd6e62d0c0dbced189fb1ef849b36385abf1e0199e73c&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345593565487145/3240220_20261010075939_1.png?ex=6b124aee&is=6b10f96e&hm=2db6da9e78b1719c1116e6af7994fbf6ec0c40938f7a6152558d77e7cec93229&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345594538299453/3240220_20261010080225_1.png?ex=6b10f96e&is=6b0fa7ee&hm=6b60cb0d7d069b60ba5239c0a36c218c922851a01c1b25d76b6303f2ca4bd8db&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1558345594538299453/3240220_20261010080225_1.png?ex=6b124aee&is=6b10f96e&hm=b58cace4632413dd539f2e2a551a2318a5e9c7187da0689d2b7aff68a0368af6&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
@@ -539,7 +539,7 @@
     "content": "@CoreFX Per-weather volumetric clouds app. Each weather can carry multiple presets of volumetric clouds that you can edit and they will be changing with their own probability system that you can also can change, basically it replicates how Cloudhats are working, but with even more freedom of editing",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557843049516892210/18EB027C-BC2F-490A-B9ED-525B8CA16833.png?ex=6b111fa6&is=6b0fce26&hm=aca0681889643b2052780f85877ba4509ac81e1fa890fc6d04225bbf6dd72d79&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557843049516892210/18EB027C-BC2F-490A-B9ED-525B8CA16833.png?ex=6b127126&is=6b111fa6&hm=b46365d105b603ee6d755a7536e6ec3a95be6ac62fc7f18d1370fea9df0c7f8b&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1010
@@ -555,19 +555,19 @@
     "content": "@CoreFX First prototype of our new volumetric clouds system",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557642559998787665/6B22339E-60B2-40AD-9A31-844F91EC040C.png?ex=6b110dad&is=6b0fbc2d&hm=ca40f6919b89ce0f25ff4b942d14232d69bff2c21a52bec50779612ac1f0fa10&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557642559998787665/6B22339E-60B2-40AD-9A31-844F91EC040C.png?ex=6b125f2d&is=6b110dad&hm=ebebe7c377ebf3ca68da3ac7c56765aa4f1c6a1fe0b341c568c2428262766f62&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557642561080922142/3353FA04-8228-4694-8AA7-88150203D40F.png?ex=6b110dae&is=6b0fbc2e&hm=a01fd5b56c35457be1d29d95de12f608361271114fedfc2513c4e2da032a241c&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557642561080922142/3353FA04-8228-4694-8AA7-88150203D40F.png?ex=6b125f2e&is=6b110dae&hm=d322a0cfc4970d7d3f7aa37e56a0b37efb315c39929bc963e5210c0f5207d16d&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557642562171314267/6154C49B-AEBC-4F2B-BF99-501102D652EC.png?ex=6b110dae&is=6b0fbc2e&hm=bd75329ab0521f73de758eff6de842eb54a8a5e758400986e6c97737734f2e7e&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557642562171314267/6154C49B-AEBC-4F2B-BF99-501102D652EC.png?ex=6b125f2e&is=6b110dae&hm=3d551951f6bfb49659949942e909cce0b3e22d51adc6f316aa001ed7efccafb5&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
@@ -583,13 +583,13 @@
     "content": "@CoreFX We are developing new cloud & sky system from literal scratch, and switch to volumetric clouds & physical sky on every weather\n\nyou will also be able to create your own volumetric clouds presets through new app we made, export to CoreFX addon and use in the game",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557292517676945449/012D7BE4-8B7C-4E2E-B645-D6AF0CF86BEE.png?backend=b2&ex=6b11192d&is=6b0fc7ad&hm=7bf26ee1b9f5c28d623432f5892007ab2d6a35aead705d90a84e90fea69d33f0&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557292517676945449/012D7BE4-8B7C-4E2E-B645-D6AF0CF86BEE.png?backend=b2&ex=6b126aad&is=6b11192d&hm=52237a86854fd60daa12a41269ade3fff619713845b75a12f6a7843c9acf07ba&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1006
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557292518834708572/B4ECB8F5-B534-4A75-AF0D-700088E1281E.png?backend=b2&ex=6b11192d&is=6b0fc7ad&hm=62018e67a794577c6d50feb70aa65d753758ecfa1360313baeba6aeba17b6231&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1557292518834708572/B4ECB8F5-B534-4A75-AF0D-700088E1281E.png?backend=b2&ex=6b126aad&is=6b11192d&hm=a8e27e829167cfe243a5fec18046ebf60b367d32826d783bbff7784671cdd750&",
         "contentType": "image/png",
         "width": 1919,
         "height": 1012
@@ -605,13 +605,13 @@
     "content": "@CoreFX Also a good addition, all vehicle emissives now cast real ray traced lighting, not just a fake light sources",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554338597908521010/3240220_20260929064549_1.png?ex=6b10e61f&is=6b0f949f&hm=0538488fdc4734ee2dda55e07b9b807d409886d1becdbab7a0b7399082802476&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554338597908521010/3240220_20260929064549_1.png?ex=6b12379f&is=6b10e61f&hm=1cdf16e2c60005573bc01f26c7f47859614762bf7a4d1136e2a27024982b4b9e&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554338598856425552/3240220_20260929064554_1.png?ex=6b10e620&is=6b0f94a0&hm=a105de37e42e6a1e4df2b8e423c827dad8d46b80cf4b38aeafc49259e392e6be&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554338598856425552/3240220_20260929064554_1.png?ex=6b1237a0&is=6b10e620&hm=cee1c8085e3cbd18b58ccd9c05e2d24c09282d0c2e70d807ef6120a0187836e8&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
@@ -627,49 +627,49 @@
     "content": "@CoreFX We are slowly turning GTA 5 Enhanced Ray Tracing into Path Tracing, here's our progress so far on all the improvements (Vanilla RT/CoreFX RT)",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336649792454707/3240220_20260929063418_1.png?ex=6b10e44f&is=6b0f92cf&hm=381e99c24b59d9f8c82d0835291491b2ddf5e338d9220e1b5a62694218bf5ebd&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336649792454707/3240220_20260929063418_1.png?ex=6b1235cf&is=6b10e44f&hm=9b84478d3163dcd57f68819fa55b0fff4069a431e6398210cde27af05f2c5e50&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336650539180113/3240220_20260929063423_1.png?ex=6b10e44f&is=6b0f92cf&hm=383b082e436c84439fdb831157c90f726937aecf543676154cb35e3d3bdfdf8a&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336650539180113/3240220_20260929063423_1.png?ex=6b1235cf&is=6b10e44f&hm=a804cae489f329e0a3b94ee3ab205f068e8268f72cd12ebda5e7d5878d2c7b1a&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336651357065296/3240220_20260929063009_1.png?ex=6b10e44f&is=6b0f92cf&hm=bad7b45381dbe833332a51c27a673e3117d3358004e86db190c89244cad0ab57&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336651357065296/3240220_20260929063009_1.png?ex=6b1235cf&is=6b10e44f&hm=9e4a5cfdabef567339817701e6136b7016aaef412f2bcd73b40db738f0b6c727&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336652250320946/3240220_20260929063016_1.png?ex=6b10e450&is=6b0f92d0&hm=dea906ce715fd4fc527820e6e3c7287b53fe155e76ee90eabccc392f704f93fe&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336652250320946/3240220_20260929063016_1.png?ex=6b1235d0&is=6b10e450&hm=e869d908b92464d4ecf945b97337b1d9bd85ba8d3e035d613c03cd5a029cc939&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336653072408676/3240220_20260929061715_1.png?ex=6b10e450&is=6b0f92d0&hm=db70bb094ecafc8ad311ecb34dc544392c0cf24f2268b07441f4ddc31b9a39bd&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336653072408676/3240220_20260929061715_1.png?ex=6b1235d0&is=6b10e450&hm=af4596864818c13ca760a4246cccd622772e8b45fffa99afe37e23836cdb4f5f&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336653840089208/3240220_20260929061720_1.png?ex=6b10e450&is=6b0f92d0&hm=c2349183cd02f54c922286b2ceae44754cc0149496e5a25a7501b920e00d990b&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336653840089208/3240220_20260929061720_1.png?ex=6b1235d0&is=6b10e450&hm=f39091f504f3600adf3a42ee46188f960cbe37f22ef5a30b4f080e4b736fb837&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336654632816760/3240220_20260929060237_1.png?ex=6b10e450&is=6b0f92d0&hm=c0a3e275f0f943c4413eb9d50b393b3082e786f545a61dac2f03d5c669a08230&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336654632816760/3240220_20260929060237_1.png?ex=6b1235d0&is=6b10e450&hm=105482cc8e8aaf8e204379890031575323d2c60872719e9a93b87618612770e6&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336655547039804/3240220_20260929060243_1.png?ex=6b10e450&is=6b0f92d0&hm=cc3b350da7e29e8b15c578176ec4b28c54a73d02999721a95b209ee731b0bb9f&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554336655547039804/3240220_20260929060243_1.png?ex=6b1235d0&is=6b10e450&hm=5e8f005e5e73cb1309123d1da686bf65dd9c66c1d87dcb24a339886833c085aa&",
         "contentType": "image/png",
         "width": 3840,
         "height": 2160
@@ -686,7 +686,7 @@
     "content": "@CoreFX New CoreFX addon WIP menu and new Enhanced RT improvements: old A-SVGF denoiser was replaced by NRD (NVIDIA Real-Time Denoiser) which is just slightly weaker than Ray Reconstruction but can run on any GPU, since it's not AI denoiser",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554024497261183046/Grand_Theft_Auto_V_Enhanced_2026.09.28_-_09.56.19.01.mp4?ex=6b111318&is=6b0fc198&hm=14dccc472379aec34349ea32c90740b4d8c021f46048171c86a71a96bcd78350&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1554024497261183046/Grand_Theft_Auto_V_Enhanced_2026.09.28_-_09.56.19.01.mp4?ex=6b126498&is=6b111318&hm=a7c45f43f39069b386d28983dd4a7776781ca066fb3057f58a5a487aa7307d08&",
         "contentType": "video/mp4",
         "width": 3840,
         "height": 2160
@@ -703,49 +703,49 @@
     "content": "@CoreFX Ported new light speculars from Enhanced into Legacy, so night will feel much different now\n\nbefore/after",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565123325460490/image.png?ex=6b10b8c5&is=6b0f6745&hm=91b26b1ee3d1f78bb14559e72f362e64350075164660c67e7205dffe31dea800&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565123325460490/image.png?ex=6b120a45&is=6b10b8c5&hm=17cf370ebf57eb38fb873924ef7993ee0f09ef69559336516feb46e2a1e91886&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565123917119488/image.png?ex=6b10b8c5&is=6b0f6745&hm=6c42b6dfe2802ce06410d514082a5babb57bc24d1fd357dd98055b4d4522419c&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565123917119488/image.png?ex=6b120a45&is=6b10b8c5&hm=96ffbdd1018ede47c514d16ea7d4cbb5d8d4356bcd7f17354d9dcbf8c1a64ca7&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565124525301820/image.png?ex=6b10b8c5&is=6b0f6745&hm=40107a20f957577fa2f06e5431e37c74cf1bbbe9a5d6037f1b5244fda055cae5&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565124525301820/image.png?ex=6b120a45&is=6b10b8c5&hm=ab0d28be5968876db57f277144b433da6daa41968acb2c91faacbfb80a8e203e&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565125120884806/image.png?ex=6b10b8c5&is=6b0f6745&hm=54a72cc0cbf0386d6e6500eb027376fa139a73e150d0e7c01a0c177f5c44243b&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565125120884806/image.png?ex=6b120a45&is=6b10b8c5&hm=12714386abf9d6dc1ceda0e3986d0488866a86e473e2502ca0f6ebd8c84bb56a&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565125791981648/image.png?ex=6b10b8c5&is=6b0f6745&hm=a475884ce978db2f07bf23102f41d76c29234d123b8a9a5ab87a77b95bb9bd2a&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565125791981648/image.png?ex=6b120a45&is=6b10b8c5&hm=d349d74d42047d31ccde8206471f4f96d4118827e7a022cc560b2a0166246636&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565126609739846/image.png?ex=6b10b8c6&is=6b0f6746&hm=8c180063ea86b961cfb9f69e9a9803a2081555da3e58207c673c1288923ef758&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565126609739846/image.png?ex=6b120a46&is=6b10b8c6&hm=506c9e7fbab72b74f23580c3593f4fd0971eac4c40b776adf141324bb8070d3f&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565127209648128/image.png?ex=6b10b8c6&is=6b0f6746&hm=54d5c827a24e6d9c15a01ab3fc33d9af530b5d1f6c83a0ab2ca1674e2a8bf74a&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565127209648128/image.png?ex=6b120a46&is=6b10b8c6&hm=3200358ec9f9f64fa97f8c25d5c69bbe2ddc10ed79f24a36ed6aacc1e41bf35d&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
       },
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565127842996284/image.png?ex=6b10b8c6&is=6b0f6746&hm=beb659d5623659a12412d3a96f3cd7ace067fb41af5f749f21f6843a432b024d&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553565127842996284/image.png?ex=6b120a46&is=6b10b8c6&hm=d2a65235110cb2980143fe478696773b5579c70db4da38a7a467c9124dca2bce&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
@@ -761,7 +761,7 @@
     "content": "@CoreFX Fixed SSR reflections for Legacy on vehicles, you can now see the vehicle itself in a reflection",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553510846565457960/image.png?ex=6b112ef8&is=6b0fdd78&hm=d573c6b82499d223985969395a2624f99ea1b7027aa9e7491b2fbb25c90b18b7&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553510846565457960/image.png?ex=6b128078&is=6b112ef8&hm=dbdbae580d353bf9c69b21c7ed405632cc466eb9c082d8b3a3d7d56d3025fea8&",
         "contentType": "image/png",
         "width": 1920,
         "height": 1080
@@ -777,7 +777,7 @@
     "content": "@CoreFX Currently fixing Legacy reflection cubemaps, comparison between old and new behavior shaders which fixes their orientation entirely\n\n- No reflection drift when moving the camera around\n- Screen space reflections on vehicles will be correct and you will see reflected parts of the vehicle properly, also properly reflected characters",
     "attachments": [
       {
-        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553376050082488521/Grand_Theft_Auto_V_2026.09.26_-_14.58.36.03.mp4?ex=6b10b16e&is=6b0f5fee&hm=46ddb74875afbfb6cccaaaa42017466293b34c946234eb5d8c5238ce639e5b4c&",
+        "url": "https://cdn.discordapp.com/attachments/1080896900926017686/1553376050082488521/Grand_Theft_Auto_V_2026.09.26_-_14.58.36.03.mp4?ex=6b1202ee&is=6b10b16e&hm=52e2e98be97429f8f1abce75506b095c25e30d0667b7264c51b17a1e21c45bad&",
         "contentType": "video/mp4",
         "width": 1920,
         "height": 1080
